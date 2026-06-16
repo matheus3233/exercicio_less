@@ -1,0 +1,13 @@
+{
+  "name": "atv-less",
+  "version": "1.0.0",
+  "description": "Projeto convertido para LESS com script de build",
+  "scripts": {
+    "build": "lessc styles.less styles.css",
+    "build:compressed": "lessc --clean-css styles.less styles.min.css",
+    "watch": "npx less-watch-compiler . . styles.less"
+  },
+  "devDependencies": {
+    "less": "^4.1.4"
+  }
+}
